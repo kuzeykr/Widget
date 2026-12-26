@@ -4,19 +4,31 @@ workflows:
     max_build_duration: 60
     environment:
       vars:
-        XCODE_PROJECT: "ios/App/App.xcodeproj"
         XCODE_SCHEME: "App"
     scripts:
-      - name: Install dependencies and sync Capacitor
+      - name: Prepare Capacitor iOS project
         script: |
-          if [ -f package.json ]; then
-            npm ci || npm install
-            npx cap sync ios || true
+          set -e
+          mkdir -p www
+          if [ -f index.html ] && [ ! -f www/index.html ]; then
+            cp index.html www/index.html
           fi
+          if [ ! -f package.json ]; then
+            npm init -y
+          fi
+          npm install --no-save @capacitor/core @capacitor/cli @capacitor/ios
+          if [ ! -f capacitor.config.json ] && [ ! -f capacitor.config.ts ]; then
+            npx cap init "WidgetApp" "com.kuzey.widget" --web-dir=www
+          fi
+          if [ ! -d ios/App ]; then
+            npx cap add ios
+          fi
+          npx cap sync ios
       - name: Build unsigned iOS archive
         script: |
+          set -e
           xcodebuild \
-            -project "$XCODE_PROJECT" \
+            -project "ios/App/App.xcodeproj" \
             -scheme "$XCODE_SCHEME" \
             -sdk iphoneos \
             -configuration Release \
@@ -26,8 +38,9 @@ workflows:
             CODE_SIGNING_REQUIRED=NO
       - name: Package .ipa
         script: |
+          set -e
           mkdir -p build/ipa/Payload
           cp -r build/App.xcarchive/Products/Applications/*.app build/ipa/Payload/
-          cd build/ipa && zip -r ../KuzeyApp.ipa Payload
+          cd build/ipa && zip -r ../WidgetApp.ipa Payload
     artifacts:
       - build/*.ipa
