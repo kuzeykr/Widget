@@ -1,0 +1,33 @@
+workflows:
+  ios-unsigned-ipa:
+    name: iOS Unsigned IPA
+    max_build_duration: 60
+    environment:
+      vars:
+        XCODE_PROJECT: "ios/App/App.xcodeproj"
+        XCODE_SCHEME: "App"
+    scripts:
+      - name: Install dependencies and sync Capacitor
+        script: |
+          if [ -f package.json ]; then
+            npm ci || npm install
+            npx cap sync ios || true
+          fi
+      - name: Build unsigned iOS archive
+        script: |
+          xcodebuild \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -sdk iphoneos \
+            -configuration Release \
+            -archivePath build/App.xcarchive \
+            archive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO
+      - name: Package .ipa
+        script: |
+          mkdir -p build/ipa/Payload
+          cp -r build/App.xcarchive/Products/Applications/*.app build/ipa/Payload/
+          cd build/ipa && zip -r ../KuzeyApp.ipa Payload
+    artifacts:
+      - build/*.ipa
