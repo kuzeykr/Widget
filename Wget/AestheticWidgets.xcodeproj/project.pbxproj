@@ -1,0 +1,332 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA1000010000000000000001 /* AestheticWidgetsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000010000000000000001 /* AestheticWidgetsApp.swift */; };
+		AA1000020000000000000002 /* AppStorageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000020000000000000002 /* AppStorageStore.swift */; };
+		AA1000030000000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000030000000000000003 /* ContentView.swift */; };
+		AA1000040000000000000004 /* WidgetRefresh.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000040000000000000004 /* WidgetRefresh.swift */; };
+		AA1000050000000000000005 /* AestheticWidgetsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2000050000000000000005 /* AestheticWidgetsWidget.swift */; };
+		AA1000060000000000000006 /* AppStorageStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA20000A000000000000000A /* AppStorageStore.swift */; };
+		AA1000070000000000000007 /* AestheticWidgetsWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = AA3000030000000000000003 /* AestheticWidgetsWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AA4000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA3000020000000000000002;
+			remoteInfo = AestheticWidgetsWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AA5000020000000000000002 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AA1000070000000000000007 /* AestheticWidgetsWidget.appex in Embed App Extensions */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AA2000010000000000000001 /* AestheticWidgetsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AestheticWidgetsApp.swift; sourceTree = "<group>"; };
+		AA2000020000000000000002 /* AppStorageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorageStore.swift; sourceTree = "<group>"; };
+		AA2000030000000000000003 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA2000040000000000000004 /* WidgetRefresh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRefresh.swift; sourceTree = "<group>"; };
+		AA2000050000000000000005 /* AestheticWidgetsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AestheticWidgetsWidget.swift; sourceTree = "<group>"; };
+		AA2000060000000000000006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2000070000000000000007 /* AestheticWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AestheticWidgets.entitlements; sourceTree = "<group>"; };
+		AA2000080000000000000008 /* WidgetInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA2000090000000000000009 /* AestheticWidgetsWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AestheticWidgetsWidget.entitlements; sourceTree = "<group>"; };
+		AA20000A000000000000000A /* AppStorageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppStorageStore.swift; path = ../AestheticWidgets/AppStorageStore.swift; sourceTree = "<group>"; };
+		AA3000010000000000000001 /* AestheticWidgets.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AestheticWidgets.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA3000030000000000000003 /* AestheticWidgetsWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AestheticWidgetsWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA5000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA5000030000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA6000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				AA6000010000000000000001 /* AestheticWidgets */,
+				AA6000020000000000000002 /* AestheticWidgetsWidget */,
+				AA6000030000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA6000010000000000000001 /* AestheticWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				AA2000010000000000000001 /* AestheticWidgetsApp.swift */,
+				AA2000020000000000000002 /* AppStorageStore.swift */,
+				AA2000030000000000000003 /* ContentView.swift */,
+				AA2000040000000000000004 /* WidgetRefresh.swift */,
+				AA2000060000000000000006 /* Info.plist */,
+				AA2000070000000000000007 /* AestheticWidgets.entitlements */,
+			);
+			path = AestheticWidgets;
+			sourceTree = "<group>";
+		};
+		AA6000020000000000000002 /* AestheticWidgetsWidget */ = {
+			isa = PBXGroup;
+			children = (
+				AA20000A000000000000000A /* AppStorageStore.swift */,
+				AA2000050000000000000005 /* AestheticWidgetsWidget.swift */,
+				AA2000080000000000000008 /* WidgetInfo.plist */,
+				AA2000090000000000000009 /* AestheticWidgetsWidget.entitlements */,
+			);
+			path = AestheticWidgetsWidget;
+			sourceTree = "<group>";
+		};
+		AA6000030000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA3000010000000000000001 /* AestheticWidgets.app */,
+				AA3000030000000000000003 /* AestheticWidgetsWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA3000010000000000000001 /* AestheticWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA7000010000000000000001 /* Build configuration list for PBXNativeTarget "AestheticWidgets" */;
+			buildPhases = (
+				AA8000010000000000000001 /* Sources */,
+				AA5000010000000000000001 /* Frameworks */,
+				AA5000020000000000000002 /* Embed App Extensions */,
+			);
+			buildRules = ();
+			dependencies = (
+				AA9000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = AestheticWidgets;
+			productName = AestheticWidgets;
+			productReference = AA3000010000000000000001 /* AestheticWidgets.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA3000020000000000000002 /* AestheticWidgetsWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA7000020000000000000002 /* Build configuration list for PBXNativeTarget "AestheticWidgetsWidget" */;
+			buildPhases = (
+				AA8000020000000000000002 /* Sources */,
+				AA5000030000000000000003 /* Frameworks */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = AestheticWidgetsWidget;
+			productName = AestheticWidgetsWidget;
+			productReference = AA3000030000000000000003 /* AestheticWidgetsWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA3000010000000000000001 = {CreatedOnToolsVersion = 15.0;};
+					AA3000020000000000000002 = {CreatedOnToolsVersion = 15.0;};
+				};
+			};
+			buildConfigurationList = AA7000030000000000000003 /* Build configuration list for PBXProject "AestheticWidgets" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, tr, Base);
+			mainGroup = AA6000000000000000000000;
+			productRefGroup = AA6000030000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA3000010000000000000001 /* AestheticWidgets */,
+				AA3000020000000000000002 /* AestheticWidgetsWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXTargetDependency section */
+		AA9000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA3000020000000000000002 /* AestheticWidgetsWidget */;
+			targetProxy = AA4000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA8000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000010000000000000001 /* AestheticWidgetsApp.swift in Sources */,
+				AA1000020000000000000002 /* AppStorageStore.swift in Sources */,
+				AA1000030000000000000003 /* ContentView.swift */,
+				AA1000040000000000000004 /* WidgetRefresh.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA8000020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA1000050000000000000005 /* AestheticWidgetsWidget.swift in Sources */,
+				AA1000060000000000000006 /* AppStorageStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA7000040000000000000004 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "Apple Development";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Debug;
+		};
+		AA7000050000000000000005 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1";
+			};
+			name = Release;
+		};
+		AA7000060000000000000006 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AestheticWidgets/AestheticWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = AestheticWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hello.aestheticwidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Debug;
+		};
+		AA7000070000000000000007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AestheticWidgets/AestheticWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = AestheticWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hello.aestheticwidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Release;
+		};
+		AA7000080000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AestheticWidgetsWidget/AestheticWidgetsWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = AestheticWidgetsWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hello.aestheticwidgets.AestheticWidgetsWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Debug;
+		};
+		AA7000090000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = AestheticWidgetsWidget/AestheticWidgetsWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = AestheticWidgetsWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hello.aestheticwidgets.AestheticWidgetsWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA7000010000000000000001 /* Build configuration list for PBXNativeTarget "AestheticWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA7000060000000000000006 /* Debug */,
+				AA7000070000000000000007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA7000020000000000000002 /* Build configuration list for PBXNativeTarget "AestheticWidgetsWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA7000080000000000000008 /* Debug */,
+				AA7000090000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA7000030000000000000003 /* Build configuration list for PBXProject "AestheticWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA7000040000000000000004 /* Debug */,
+				AA7000050000000000000005 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = AA0000000000000000000000 /* Project object */;
+}
